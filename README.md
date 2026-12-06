@@ -4,5 +4,7 @@ I created this for beginners that want boosting to be easier! This is a simple o
 You can hide the scan box that it uses to track your precision.
 
 CTRL+Scroll-Wheel = Individual Size Change
+
 Hold-Left-Click+Move-Mouse = Move Timer
+
 Pretty simple lol
